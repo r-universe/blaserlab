@@ -11,6 +11,7 @@
 [submodule "BPCells"]
 	path = BPCells
 	url = https://github.com/bnprks/BPCells
+	subdir = r
 [submodule "CellChat"]
 	path = CellChat
 	url = https://github.com/jinworks/CellChat
@@ -119,6 +120,9 @@
 [submodule "penalized"]
 	path = penalized
 	url = https://github.com/cran/penalized
+[submodule "projectData.monocle3"]
+	path = projectData.monocle3
+	url = https://github.com/blaserlab/projectData.monocle3
 [submodule "rdoc"]
 	path = rdoc
 	url = https://github.com/mdequeljoe/rdoc
