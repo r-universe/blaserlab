@@ -120,6 +120,9 @@
 [submodule "penalized"]
 	path = penalized
 	url = https://github.com/cran/penalized
+[submodule "projectData.Seurat"]
+	path = projectData.Seurat
+	url = https://github.com/blaserlab/projectData.Seurat
 [submodule "projectData.monocle3"]
 	path = projectData.monocle3
 	url = https://github.com/blaserlab/projectData.monocle3
