@@ -123,6 +123,9 @@
 [submodule "projectData.Seurat"]
 	path = projectData.Seurat
 	url = https://github.com/blaserlab/projectData.Seurat
+[submodule "projectData.arrow"]
+	path = projectData.arrow
+	url = https://github.com/blaserlab/projectData.arrow
 [submodule "projectData.monocle3"]
 	path = projectData.monocle3
 	url = https://github.com/blaserlab/projectData.monocle3
